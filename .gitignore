@@ -1,0 +1,7 @@
+# Credentials — never commit this
+config.php
+.env
+
+# OS
+.DS_Store
+Thumbs.db
